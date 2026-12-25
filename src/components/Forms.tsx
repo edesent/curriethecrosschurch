@@ -149,7 +149,7 @@ export function RideForm({ dark = false }: { dark?: boolean }) {
         <select name="service" className="field">
           <option>Sunday Worship, 11:00 AM</option>
           <option>Thursday Night Service, 6:00 PM</option>
-          <option>Turkey Giveaway & Coat Drive, Nov 21</option>
+          
           <option>Every Sunday</option>
         </select>
       </label>
