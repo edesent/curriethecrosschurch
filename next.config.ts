@@ -10,8 +10,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/van", destination: "/ride", permanent: false },
-      { source: "/turkey", destination: "/turkey-giveaway", permanent: false },
-      { source: "/coats", destination: "/turkey-giveaway#coats", permanent: false },
+      { source: "/turkey-giveaway", destination: "/", permanent: false },
+      { source: "/turkey", destination: "/", permanent: false },
+      { source: "/coats", destination: "/", permanent: false },
       { source: "/giving", destination: "/give", permanent: true },
       { source: "/donate", destination: "/give", permanent: true },
       { source: "/givelify", destination: "https://giv.li/06so98", permanent: false },
