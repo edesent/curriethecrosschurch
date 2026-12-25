@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import PageHead from "@/components/PageHead";
 import { church, podcastEpisodes, weekly } from "@/lib/site";
+import { FacebookMessagesSection } from "@/tools/facebook-messages/facebook-messages-section";
+
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Watch & Listen",
