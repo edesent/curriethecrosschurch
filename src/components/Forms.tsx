@@ -298,7 +298,7 @@ export function ContactForm() {
           <option>A question</option>
           <option>Joining the church</option>
           <option>The van / a ride</option>
-          <option>Turkey Giveaway & Coat Drive</option>
+          
           <option>Elevated Minds Christian School</option>
           <option>Counseling</option>
           <option>Something else</option>
