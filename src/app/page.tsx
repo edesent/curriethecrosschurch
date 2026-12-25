@@ -293,7 +293,7 @@ export default function Home() {
           <div>
             <p className="eyebrow text-brass-soft">Give</p>
             <h2 className="display mt-4 text-[clamp(3rem,7vw,5rem)]">Your gift keeps the van rolling.</h2>
-            <p className="mt-5 max-w-xl text-lg text-white/80">Tithes and offerings carry the ministry: the van, the giveaway, and the doors on Page Blvd. Give the way that’s easiest for you.</p>
+            <p className="mt-5 max-w-xl text-lg text-white/80">Tithes and offerings carry the ministry: the van and the doors on Page Blvd. Give the way that’s easiest for you.</p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <a href={giving.givelify} className="group rounded-2xl bg-white p-6 text-text transition-transform hover:-translate-y-1">
