@@ -30,7 +30,7 @@ export default function GivePage() {
           <a href={giving.cashApp} className="group flex flex-col rounded-3xl bg-[#00d64f] p-8 text-night transition-transform hover:-translate-y-1 sm:p-10">
             <p className="eyebrow text-night/70">From your phone</p>
             <CashTag className="display mt-4 block text-[clamp(2.6rem,6vw,4.4rem)] normal-case leading-none" />
-            <p className="mt-4 flex-1 text-lg text-night/80">Open Cash App, tap “Pay”, and send to our $cashtag. Add a note like “Tithe”, “Van” or “Turkeys” so we know where it goes.</p>
+            <p className="mt-4 flex-1 text-lg text-night/80">Open Cash App, tap “Pay”, and send to our $cashtag. Add a note like “Tithe” or “Van” so we know where it goes.</p>
             <span className="btn mt-8 self-start bg-night text-white">Open Cash App →</span>
           </a>
         </div>
