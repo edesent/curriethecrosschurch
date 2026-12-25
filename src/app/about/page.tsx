@@ -34,6 +34,14 @@ export default function AboutPage() {
       {/* The Curries */}
       <section className="py-20 md:py-28">
         <div className="wrap grid gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+          <Image
+            src="/photos/img-3555.jpeg"
+            alt="Apostle Currie and First Lady Currie seated together, smiling"
+            width={2065}
+            height={1792}
+            className="mx-auto w-full max-w-3xl rounded-2xl shadow-xl lg:col-span-2"
+            sizes="(min-width: 1024px) 48rem, 92vw"
+          />
           <div className="grid grid-cols-[1.3fr_1fr] gap-4">
             <Image
               src="/photos/apostle-preaching.webp"
