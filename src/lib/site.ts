@@ -152,7 +152,6 @@ export const podcastEpisodes = [
 export const nav = [
   { href: "/visit", label: "Visit" },
   { href: "/ride", label: "The Van" },
-  { href: "/turkey-giveaway", label: "Nov 21" },
   { href: "/watch", label: "Watch" },
   { href: "/about", label: "About" },
   { href: "/give", label: "Give" },
