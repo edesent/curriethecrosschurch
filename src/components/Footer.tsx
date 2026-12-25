@@ -53,7 +53,7 @@ export default function Footer() {
             {[
               ["/visit", "Plan a visit"],
               ["/ride", "The church van"],
-              ["/turkey-giveaway", "Turkey Giveaway & Coat Drive"],
+              
               ["/watch", "Watch & listen"],
               ["/about", "About us"],
               ["/contact", "Contact & prayer"],
