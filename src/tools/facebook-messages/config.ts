@@ -25,7 +25,7 @@ export const facebookMessagesConfig = {
   streamTitles: "auto" as "auto" | "date" | "facebook",
 
   // The church's time zone, so a Sunday-morning stream is dated Sunday.
-  timeZone: "America/Detroit",
+  timeZone: "America/Chicago",
 
   // Copy shown above the player while the church is live.
   liveHeading: "We're Live Right Now",
