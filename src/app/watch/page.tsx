@@ -18,6 +18,13 @@ export default function WatchPage() {
         </a>
       </PageHead>
 
+      <div
+        className="wrap pt-16"
+        style={{ "--ct-heading": "var(--text)", "--ct-accent": "var(--red)", "--ct-accent-deep": "var(--royal)", "--ct-muted": "var(--muted)", "--ct-line": "var(--line)" } as CSSProperties}
+      >
+        <FacebookMessagesSection />
+      </div>
+
       <section className="py-20 md:py-24">
         <div className="wrap grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
           <a href={church.facebook} className="group relative block overflow-hidden rounded-2xl bg-night shadow-xl">
