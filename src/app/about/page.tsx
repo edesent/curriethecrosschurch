@@ -121,10 +121,11 @@ export default function AboutPage() {
       <section className="py-20 md:py-28">
         <div className="wrap grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
           <Image
-            src="/photos/leadership.webp"
-            alt="The leadership of Currie The Cross Church together, many in black clerical shirts and collars"
-            width={1800}
-            height={1315}
+            src="https://o3hectmev11nr3rl.public.blob.vercel-storage.com/church-uploads/ex9Ry1SrsriFundJ7czh_otcig8mfjsk/IMG_4242-GaaFZvE9qzwzHVuMcTfvc40D2pUSkv.jpeg"
+            alt="The sanctuary at 4301 Page Blvd.: blue pews, tall stained glass windows and a high vaulted ceiling"
+            width={1659}
+            height={2212}
+            unoptimized
             className="w-full rounded-2xl shadow-xl"
             sizes="(min-width: 1024px) 42rem, 92vw"
           />
