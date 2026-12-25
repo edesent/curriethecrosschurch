@@ -6,7 +6,7 @@ import { giving } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Give",
-  description: "Give to Currie The Cross Church through Givelify or Cash App ($curriethecrosschurch). Your gift fuels the church van, the Turkey Giveaway & Coat Drive, and the ministry on Page Blvd.",
+  description: "Give to Currie The Cross Church through Givelify or Cash App ($curriethecrosschurch). Your gift fuels the church van and the ministry on Page Blvd.",
 };
 
 export default function GivePage() {
