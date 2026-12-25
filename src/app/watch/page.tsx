@@ -40,9 +40,6 @@ export default function WatchPage() {
               className="w-full opacity-80 transition-opacity group-hover:opacity-100"
               sizes="(min-width: 1024px) 42rem, 92vw"
             />
-            <span className="absolute left-4 top-4 flex items-center gap-2 rounded-md bg-red px-3 py-1.5 text-xs font-extrabold uppercase tracking-[0.2em] text-white">
-              <span className="h-2 w-2 animate-pulse rounded-full bg-white" /> Live
-            </span>
             <span className="absolute inset-0 grid place-items-center">
               <span className="grid h-20 w-20 place-items-center rounded-full bg-white/90 text-night shadow-xl transition-transform group-hover:scale-110">
                 <svg viewBox="0 0 24 24" className="ml-1 h-8 w-8" fill="currentColor" aria-hidden>
