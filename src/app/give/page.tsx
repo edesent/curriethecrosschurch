@@ -40,7 +40,7 @@ export default function GivePage() {
         <div className="wrap grid gap-10 lg:grid-cols-3">
           {[
             ["The van", "Repairs, insurance and gas so the church van can bring neighbors to worship.", "Note: “Van”", "/ride"],
-            ["The giveaway", "Turkeys for Thanksgiving tables and coats for the winter, November 21.", "Note: “Turkeys”", "/turkey-giveaway"],
+            
             ["The house", "Keeping the doors open and the lights on at 4301 Page Blvd.", "Tithes & offerings", "/visit"],
           ].map(([t, d, n, h]) => (
             <div key={t} className="border-t-4 border-amber pt-6">
