@@ -129,7 +129,7 @@ export default function Home() {
             </h2>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
               That’s the plan. Our {van.what} is how we bring the community to the house of God, and right now it needs work to get back on the road. Once it’s running,
-              it will run a Sunday pickup loop through the neighborhood, and to Thursday nights and the November 21 giveaway too.
+              it will run a Sunday pickup loop through the neighborhood, and to Thursday nights too.
             </p>
             <ul className="mt-8 grid gap-3 sm:grid-cols-3">
               {van.needs.map((n, i) => (
