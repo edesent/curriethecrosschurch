@@ -22,6 +22,7 @@ export default function Home() {
         <div className="wrap relative pb-20 pt-10 md:pb-28 md:pt-14">
           <div className="max-w-[40rem]">
             <DestinationSign messages={signMessages} />
+            <p className="serif mt-8 text-[clamp(2.2rem,6vw,3.6rem)] leading-none text-brass-soft">Merry Christmas!</p>
             <h1 className="display mt-10 text-[clamp(4.2rem,15vw,10rem)] drop-shadow-[0_6px_30px_rgb(0_0_0/0.5)]">
               No Uber
               <br />
