@@ -81,8 +81,8 @@ export default function Home() {
           <div className="relative mx-auto w-full max-w-md" data-reveal>
             <div className="absolute -left-4 -top-4 h-full w-full rounded-2xl bg-royal" aria-hidden />
             <Image
-              src="/photos/curries-collars.webp"
-              alt="Apostle Marlowe Currie and First Lady Currie in clerical collars, smiling in the fellowship hall"
+              src="/photos/img-0011.png"
+              alt="Apostle Currie in a red robe speaking into a microphone, with First Lady Currie in a white robe beside him"
               width={720}
               height={960}
               className="relative rounded-2xl object-cover shadow-xl"
