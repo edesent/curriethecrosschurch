@@ -12,7 +12,7 @@ export const facebookMessagesConfig = {
 
   // Public link to the church's Facebook Page. Used by the "See more on
   // Facebook" button and shown on its own until the pastor has connected.
-  facebookUrl: "https://www.facebook.com/profile.php?id=61553378697644",
+  facebookUrl: "https://www.facebook.com/curriethecrosschurch",
 
   // How many recent messages to show in the grid (up to 30).
   limit: 12,
